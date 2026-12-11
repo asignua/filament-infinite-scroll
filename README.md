@@ -185,6 +185,8 @@ See [CHANGELOG.md](https://github.com/asignua/filament-infinite-scroll/blob/main
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
 
+This plugin on asign.tech: <https://asign.tech/en/plugins/infinite-scroll>
+
 Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
